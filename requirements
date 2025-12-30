@@ -1,0 +1,5 @@
+1.create a basic backend template  to login a user into DB.
+
+example access jwt token : eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoiYW1hbnBhbDhzc3M3NkBnbWFpbC5jb20iLCJpYXQiOjE3NjYzNzQ5MDYsImV4cCI6MTc2NjQ2MTMwNn0.vBIkVUFsQTBYjjlLtbe4MWdPI6FjyrJ-PbT72oU7_vA
+
+here currently i m using my personal GOOGLE CLOUD CREDENTIALS.
